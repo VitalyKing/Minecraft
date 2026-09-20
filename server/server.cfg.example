@@ -1,0 +1,24 @@
+# Конфигурация классического сервера SA-MP 0.3.7 R2+.
+# Используйте, если собирали режим через ./scripts/build.sh --samp
+
+echo Los Santos Roleplay
+lanmode 0
+rcon_password CHANGE_ME
+maxplayers 100
+port 7777
+hostname Los Santos Roleplay | RU
+gamemode0 roleplay 1
+filterscripts
+plugins
+announce 0
+query 1
+chatlogging 1
+weburl
+onfoot_rate 40
+incar_rate 40
+weapon_rate 40
+stream_distance 300.0
+stream_rate 1000
+maxnpc 0
+logtimeformat [%H:%M:%S]
+language Russian

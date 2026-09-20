@@ -1,0 +1,37 @@
+{
+    "name": "Los Santos Roleplay | RU",
+    "language": "Russian",
+    "website": "",
+    "announce": false,
+    "max_players": 100,
+    "sleep": 5,
+    "network": {
+        "port": 7777
+    },
+    "rcon": {
+        "enable": true,
+        "password": "CHANGE_ME"
+    },
+    "pawn": {
+        "main_scripts": [
+            "roleplay 1"
+        ],
+        "legacy_plugins": [],
+        "side_scripts": []
+    },
+    "logging": {
+        "enable": true,
+        "file": "log.txt",
+        "log_chat": true,
+        "log_deaths": true,
+        "log_connection_messages": true
+    },
+    "game": {
+        "mode": "Roleplay",
+        "map": "San Andreas",
+        "use_manual_engine_and_lights": true,
+        "use_player_ped_anims": true,
+        "use_entry_exit_markers": false,
+        "lag_compensation_mode": 1
+    }
+}

@@ -1,0 +1,21 @@
+services:
+  roleplay:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: ls-roleplay:latest
+    container_name: ls-roleplay
+    restart: unless-stopped
+    ports:
+      - "7777:7777/udp"
+      - "7777:7777/tcp"
+    environment:
+      # Задайте свой пароль: RCON_PASSWORD=... docker compose up -d
+      RCON_PASSWORD: "${RCON_PASSWORD:-}"
+    volumes:
+      # SQLite-база и логи живут в scriptfiles и переживают пересборку образа.
+      - roleplay-data:/opt/roleplay/server/scriptfiles
+    stop_grace_period: 30s
+
+volumes:
+  roleplay-data:
