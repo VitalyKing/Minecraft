@@ -1,0 +1,8 @@
+.git
+.tools
+build
+pawno/include
+server/omp-server
+server/config.json
+server/gamemodes/*.amx
+server/scriptfiles/*.db*

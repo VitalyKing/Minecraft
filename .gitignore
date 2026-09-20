@@ -1,0 +1,32 @@
+# Инструменты и зависимости, которые ставит scripts/setup.sh
+/.tools/
+/pawno/include/
+/build/
+
+# Артефакты сборки
+*.amx
+*.lst
+
+# Сервер и его данные
+/server/omp-server
+/server/omp-discord*
+/server/components/
+/server/plugins/
+/server/models/
+/server/*.so
+/server/log.txt
+/server/logs/
+/server/crashinfo.txt
+
+# Конфиг содержит пароль RCON — генерируется из .example
+/server/config.json
+/server/server.cfg
+
+# База игроков
+/server/scriptfiles/*.db
+/server/scriptfiles/*.db-wal
+/server/scriptfiles/*.db-shm
+
+# Разное
+.DS_Store
+*.swp
